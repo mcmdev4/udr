@@ -1,15 +1,15 @@
 Package: gde
-Version: 1.5
+Version: 1.6
 Architecture: all
 Maintainer: Hunor
 Depends: dialog, curl, git, gh
 Priority: optional
 Section: utils
-Filename: pool/main/g/gde/gde_1.5_all.deb
-Size: 26640
-SHA256: cb60baa7352bf0a63eb85c01e5a09f2c24424d7178d5010b0cf5ab49d58d40fd
-SHA1: 766552aca9c6db6cb0adffd1e3a447980d93af40
-MD5sum: f0c911568843a3790cabb799ecbdea24
+Filename: pool/main/g/gde/gde_1.6_all.deb
+Size: 26852
+SHA256: b2ccb6b516a5d5a353e45dc7e58073b34f211ec0de7388922c512ae3652a2bf4
+SHA1: a09a97a561ef3b990526838ad432d74676c43c44
+MD5sum: e7be9c0157b9a4d89e897c2e52000d39
 Description: a simple tui for beginner devs
 
 Package: rntool
