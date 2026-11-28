@@ -12,6 +12,20 @@ SHA1: a09a97a561ef3b990526838ad432d74676c43c44
 MD5sum: e7be9c0157b9a4d89e897c2e52000d39
 Description: a simple tui for beginner devs
 
+Package: qdi
+Version: 1.0
+Architecture: all
+Maintainer: Hunor
+Depends: wget
+Priority: optional
+Section: utils
+Filename: pool/main/q/qdi/qdi_1.0_all.deb
+Size: 1734
+SHA256: 0e0eff6a6382f4bf0e62fc8b6d3da220a7a7893be68c3706ad49731f98623664
+SHA1: 617748e398e2b11369d492c0de27fd5de91e5198
+MD5sum: 04738f4f613bf1b6a80b04a34a50f66b
+Description: a deb package installer from links
+
 Package: rntool
 Version: 1.0
 Architecture: all
