@@ -1,15 +1,15 @@
 Package: gde
-Version: 1.6
+Version: 1.7
 Architecture: all
 Maintainer: Hunor
-Depends: dialog, curl, git, gh
+Depends: dialog, curl, git, gh, qdi
 Priority: optional
 Section: utils
-Filename: pool/main/g/gde/gde_1.6_all.deb
-Size: 26852
-SHA256: b2ccb6b516a5d5a353e45dc7e58073b34f211ec0de7388922c512ae3652a2bf4
-SHA1: a09a97a561ef3b990526838ad432d74676c43c44
-MD5sum: e7be9c0157b9a4d89e897c2e52000d39
+Filename: pool/main/g/gde/gde_1.7_all.deb
+Size: 27588
+SHA256: 34053405b1c1ab617907580821eff790f59433dba8005db706220de57d996299
+SHA1: dd368536bff0be83c6fda88554e008910967fba5
+MD5sum: 11c55da94dd58783df7ca4700076c828
 Description: a simple tui for beginner devs
 
 Package: qdi
