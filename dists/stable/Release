@@ -2,36 +2,36 @@ Origin: Hunor
 Label: UDR
 Suite: stable
 Codename: stable
-Date: Sun, 29 Nov 2026 11:10:07 UTC
+Date: Mon, 30 Nov 2026 19:00:45 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Great tools for developers
 MD5Sum:
- 5b8b77e2e0605f34ae9c71f69e7cf50c 1116 main/binary-amd64/Packages
- 127243a9d9f2c83a09a26d4dd6bbf440 579 main/binary-amd64/Packages.gz
+ 3788119fe022b640d21d16035d5e8347 1116 main/binary-amd64/Packages
+ 451fb0e943ac719fc0744f7f0c28bb3e 581 main/binary-amd64/Packages.gz
  09967e8efc44f623676f3e1670324e87 117 main/binary-amd64/Release
- 5b8b77e2e0605f34ae9c71f69e7cf50c 1116 main/binary-arm64/Packages
- 127243a9d9f2c83a09a26d4dd6bbf440 579 main/binary-arm64/Packages.gz
+ 3788119fe022b640d21d16035d5e8347 1116 main/binary-arm64/Packages
+ 451fb0e943ac719fc0744f7f0c28bb3e 581 main/binary-arm64/Packages.gz
  7cb8608ace14479c55d00bd02838bd4d 117 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
  7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
  bb740c4b7b7dfbc462eb4e7a457b0450 118 main/source/Release
 SHA1:
- 2cd56b542a75a671292f01b876b864e9f1dc8773 1116 main/binary-amd64/Packages
- bf5a1ed8a47767053d3ca8b2d4709f5393cee26f 579 main/binary-amd64/Packages.gz
+ 12552fb4ec92cae5881670b9213f5d2e202ce504 1116 main/binary-amd64/Packages
+ 723d23fdc48c1b07441b25400e978cad9295f133 581 main/binary-amd64/Packages.gz
  140f77a7b593e39174b92d08d7dedfce307f81e4 117 main/binary-amd64/Release
- 2cd56b542a75a671292f01b876b864e9f1dc8773 1116 main/binary-arm64/Packages
- bf5a1ed8a47767053d3ca8b2d4709f5393cee26f 579 main/binary-arm64/Packages.gz
+ 12552fb4ec92cae5881670b9213f5d2e202ce504 1116 main/binary-arm64/Packages
+ 723d23fdc48c1b07441b25400e978cad9295f133 581 main/binary-arm64/Packages.gz
  b854de8a40a6d3a726652eaaebb14b0eff576db2 117 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
  3bab4d1485558d0a1a564f4028846ac54a6c5f65 118 main/source/Release
 SHA256:
- 6aa49c04e88877f923eacc9d6f44b252f8f43ed3624af8077f33caf016fb3670 1116 main/binary-amd64/Packages
- 5e5a2ff18eb6ae275499e29724af619ddcf603be47142d499e2d6bd2956112df 579 main/binary-amd64/Packages.gz
+ 49d2f62b38f72b3c9ccc422216f5ba97aed2a4a26e6565ee47bb354bb41cf0a4 1116 main/binary-amd64/Packages
+ 214567dee13ad6f1bd0171eab6b7633ba118a14feb678c919225d83511de5131 581 main/binary-amd64/Packages.gz
  d847eeeb858dbbf5143e2bec22926bcc9fe21aa7650b30608c9f2455b865ad65 117 main/binary-amd64/Release
- 6aa49c04e88877f923eacc9d6f44b252f8f43ed3624af8077f33caf016fb3670 1116 main/binary-arm64/Packages
- 5e5a2ff18eb6ae275499e29724af619ddcf603be47142d499e2d6bd2956112df 579 main/binary-arm64/Packages.gz
+ 49d2f62b38f72b3c9ccc422216f5ba97aed2a4a26e6565ee47bb354bb41cf0a4 1116 main/binary-arm64/Packages
+ 214567dee13ad6f1bd0171eab6b7633ba118a14feb678c919225d83511de5131 581 main/binary-arm64/Packages.gz
  64f7a80604b776d48b0f50a6faa286210f0dc331f6fb3b125f9c148721c240e5 117 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
