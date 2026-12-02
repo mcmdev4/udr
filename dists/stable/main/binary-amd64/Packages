@@ -1,15 +1,15 @@
 Package: gde
-Version: 1.8
+Version: 1.9
 Architecture: all
 Maintainer: Hunor
-Depends: dialog, curl, git, gh, qdi
+Depends: dialog, curl, git, gh, qdi, gde-xsh
 Priority: optional
 Section: utils
-Filename: pool/main/g/gde/gde_1.8_all.deb
-Size: 32160
-SHA256: 65dba16f046b0f88d7d0ff94b46e0f25b76a1ff2586f903487344d7093a49628
-SHA1: eccd31d30f4249f12708b4cff3723e11d583a3c4
-MD5sum: 1c80e44329c1cf1d0c8578d4a7c986e3
+Filename: pool/main/g/gde/gde_1.9_all.deb
+Size: 39400
+SHA256: 88547abe06407982a690ee18712a68dd2eb346f6f410430cd304cae2b3e6c4d9
+SHA1: 0952111287bb9c22856d4c26dc43e41d9c8c63dd
+MD5sum: 8f5bfb6f5d560233e7cd51137a1bbc8d
 Description: a simple tui for beginner devs
 
 Package: gde-xsh
