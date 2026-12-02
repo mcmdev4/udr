@@ -12,6 +12,19 @@ SHA1: eccd31d30f4249f12708b4cff3723e11d583a3c4
 MD5sum: 1c80e44329c1cf1d0c8578d4a7c986e3
 Description: a simple tui for beginner devs
 
+Package: gde-xsh
+Version: 1.0
+Architecture: all
+Maintainer: Hunor
+Priority: optional
+Section: utils
+Filename: pool/main/g/gde-xsh/gde-xsh_1.0_all.deb
+Size: 728
+SHA256: e14a3dc021f15e8874d4c4764bd563bd046fb7602fd7b7831687d634fe1e96ad
+SHA1: 15319d406a1bc76e25076f0c8312dbd67911f356
+MD5sum: 290f861b243b9301d9730c2e7f255655
+Description: a custom shell for gde
+
 Package: qdi
 Version: 1.0
 Architecture: all
